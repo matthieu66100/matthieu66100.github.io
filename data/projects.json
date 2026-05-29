@@ -134,13 +134,21 @@
     "images_galerie": []
   },
   {
-    "id": 5,
+    "id": 40,
     "titre": "Medic@",
     "type": "Profesionel",
     "date": "2022",
     "entreprise": "Capgemini Engineering",
     "description": "IA d'assistance Medicale",
-    "details": "...",
+    "details": "Projet visant à allimenter une IA de diagnostic médical à l'aide de Corpus Medicaux français en libre accès sur internet.",
+    "objectifs": [
+      "Développer un script Python permettant de scrapper des données médicales françaises en libre accès sur internet",
+      "Collecter et nettoyer des données médicales françaises en libre accès sur internet",
+      "Mettre en place un environnement de développement pour le traitement du langage naturel (NLP)",
+      "Développer un algorythme de NLP pour extraire les informations pertinentes des corpus médicaux collectés",
+      "Entraîner un modèle de machine learning pour le diagnostic médical basé sur les données extraites",
+      "Évaluer la performance du modèle et l'améliorer en fonction des résultats obtenus"
+    ],
     "technologies": [
       "Python3"
     ],
@@ -155,7 +163,13 @@
     "date": "2023",
     "entreprise": "INEO",
     "description": "Programme de deploiement automatique d'une passerelle de communication fledge-power ",
-    "details": "...",
+    "details": "Projet visant à automatiser le déploiement d'une passerelle de communication fledge-power sur des serveurs distants, en utilisant Docker pour la conteneurisation et C++ pour le développement de l'application. L'objectif est de faciliter la mise en place de cette passerelle pour les utilisateurs finaux, en réduisant les étapes manuelles nécessaires à son installation et à sa configuration.",
+    "objectifs": [
+      "Développer un script d'automatisation pour le déploiement de la passerelle fledge-power",
+      "Utiliser Docker pour conteneuriser l'application et ses dépendances",
+      "Développer une interface utilisateur pour faciliter la configuration de la passerelle",
+      "Tester et valider le processus de déploiement automatisé sur différents environnements de serveur"
+    ],
     "technologies": [
       "Docker",
       "C++",
@@ -174,12 +188,21 @@
     "date": "2021",
     "entreprise": "IMERIR",
     "description": "Robots de combat en arene",
-    "details": "...",
+    "details": "Projet visant à participer à une compétition de combat de robots télécommandés. La conception du robot devait se conformer aux règles et aux contraintes fournies par le corps enseignant",
+    "objectifs": [
+      "Concevoir le modèle 3D du robot et de ses mechanismes en CAO",
+      "Imprimer en ABS la structure du robot et les parties mechaniques",
+      "Concevoir les schémas éléctriques du systmème",
+      "Souder, assembler et connecter les capteurs, emeteurs et carte de controle du robot",
+      "Développer un algorythme de télécommande pour permettre à l'utilisateur de contrôler le robot à distance en Bluetooth",
+      "Optimiser la performance du robot pour maximiser ses chances de victoire dans les combats"
+    ],
     "technologies": [
       "CAO",
       "Electronique",
       "ROS",
       "Python3",
+      "C++",
       "Impression 3D"
     ],
     "liens": "...",
@@ -197,7 +220,16 @@
     "date": "2024",
     "entreprise": "Apside",
     "description": "Essaim de robots d'assistance a PMR",
-    "details": "...",
+    "details": "Projet visant à développer un essaim de robots d'assistance pour les personnes à mobilité réduite (PMR). Ces robots sont conçus pour aider les PMR dans leurs tâches et leurs difficultés quotidiennes, telles que le transport d'objets, et la recuperations d'objets tombés au sol pour les déposer sur des chariots élevateurs à hauteur d'homme. L'objectif est de créer une solution innovante qui améliore la qualité de vie des PMR en leur offrant une assistance personnalisée et efficace.",
+    "objectifs": [
+      "Concevoir le modèle 3D des robots et de leurs mechanismes en CAO",
+      "Concevoir les schémas éléctriques du systmème et equiper les robots d'ESP-32 avec un Micro ROS embarqué",
+      "Mettre en place un serveur ROS pour piloter l'ensemble de l'essaim de robots",
+      "Modifier la structure éléctronique des capteurs bas-de-gamme pour augmenter leur precision et leurs distance effective",
+      "Développer un algorythme de Mapping pour permettre à chaque robot de cartographier son environement et de regrouper les informations collectées par les différents robots de l'essaim pour créer une carte globale de l'environement",
+      "Développer un algorythme de Pathfinding pour permettre à chaque robot de se déplacer de manière autonome dans son environnement en évitant les obstacles, les autres robots et en optimisant ses déplacements",
+      "Développer un algorythme de Décision pour permettre à chaque robot de prioriser les tâches selon les besoin du système et de coordonner les actions avec les autres robots de l'essaim pour accomplir les tâches de manière efficace"
+    ],
     "technologies": [
       "CAO",
       "Electronique",
@@ -220,7 +252,18 @@
     "date": "2020",
     "entreprise": "CHU Perpignan",
     "description": "Robot semi-autonome de desinfection pour le secteur medicale",
-    "details": "...",
+    "details": "Projet visant à concevoir un robot autonome capable de se déplacer dans un hôpital pour désinfecter les pièces vides à l'aide de vapeurs d'alcool et de flashs de rayons UV-C.",
+    "objectifs": [
+      "Concevoir le modèle 3D du robot et de ses mechanismes en CAO",
+      "Imprimer en ABS la structure du robot prototype à echelle 1:10 et les parties mechaniques",
+      "Concevoir les schémas éléctriques du systmème",
+      "Souder, assembler et connecter les capteurs, emeteurs et carte de controle du robot",
+      "Développer un algorythme de Mapping pour permettre au robot de cartographier son environement et de regrouper les informations collectées par les différents capteurs pour créer une carte globale de l'environement",
+      "Développer un algorythme de Pathfinding pour permettre au robot de se déplacer de manière autonome dans son environnement en évitant les obstacles et en optimisant ses déplacements",
+      "Développer un algorythme de Décision pour permettre au robot de prioriser les tâches selon les besoin du système et d'adapter son comportement en fonction des situations rencontrées",
+      "Commander et faire usiner les pièces pour concevoir un robot à taille réele",
+      "Mettre à disposition le systéme robotique dans un environement et des conditions réeles"
+    ],
     "technologies": [
       "CAO",
       "Electronique",
@@ -261,12 +304,13 @@
     "date": "2025",
     "entreprise": "Berger-Levrault",
     "description": "Analyse et POC de la migration d'une application historique vers une technologie plus recente",
-    "details": "...",
+    "details": "Projet visant à fournir des POCs et un rapport d'analyse de migration applicative C->C++ et de base de donnée Oracle->PostGres",
     "technologies": [
       "C",
       "C++",
       "Oracle",
-      "PostgreSQL"
+      "PostgreSQL",
+      "Docker"
     ],
     "liens": "...",
     "image": "assets/images/photo/MBlogo.png",
