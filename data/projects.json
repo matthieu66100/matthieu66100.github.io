@@ -12,52 +12,62 @@
       "Mettre en pratique JavaScript moderne",
       "Présenter mes projets de façon professionnelle"
     ],
-
-
     "technologies": [
       "HTML",
       "CSS",
       "JavaScript",
       "Bootstrap"
     ],
-
     "liens": "matt66100.github.io",
     "github": "https://github.com/matthieu66100/matthieu66100.github.io",
     "image": "assets/images/photo/MBlogo.png",
-    "images_galerie": [
-    ]
+    "images_galerie": []
   },
-
   {
     "id": 2,
     "titre": "Commandes Composants",
-    "type": "Proffessionel",
+    "type": "Professionel",
     "date": "2021",
     "entreprise": "Thales Avionics",
-    "description": "Logiciel de commande de composants electroniques",
-    "details": "...",
-    "objectifs":"<liste d'objectifs definissant le projet>",
-
+    "description": "Logiciel de commande de composants éléctroniques",
+    "details": "Cette application à pour objectif de permettre aux techniciens de Thales Avionics de connaitre en temps réel la quantité et la disposition des composants éléctroniques présents dans le magasin de stocks sur site. Elle permet également de gerer les ressources présentes dans la base donnée et de faciliter la commande de ses dernières auprès des differents fournisseurs de Thales.",
+    "objectifs": [
+      "Développer une application Front-End QT, C++/CLI",
+      "Mettre en place une base de donnée MariaDB",
+      "Développer une API",
+      "Permettre l'extractions de tables CSV en fonction des filtres séléctionés par l'utilisateur",
+      "Visualiser les données en temps réel sans rechargement des données",
+      "Mettre en place une liste de de grades donnant différentes autorisations aux utilisateurs de l'application",
+      "Permettre le pré-remplissage d'un mail de commande selon les critères des séléctions faits dans l'application"
+    ],
     "technologies": [
       "C++/CLI",
       "QT5",
       "MariaDB",
       "Docker"
     ],
-
     "liens": "...",
     "image": "assets/images/photo/CompCom.png",
     "images_galerie": []
   },
-
   {
     "id": 3,
     "titre": "Terra Hexapode",
     "type": "Personnel",
     "date": "2020",
     "description": "Robot de gestion agronome autonome",
-    "details": "...",
-
+    "details": "TerraHexapode est un projet visant à concevoir et à construire un robot hexapode qui porte une plante sur son dos et se déplace de manière autonome dans une pièce pour rechercher des sources de lumière solaire pour alimenter la plante. Munit de capteurs hygrometriques et d'une caméra, le robot se mettra en recherche d'humains pour faire savoir que la plante a besoin d'être arrosée.",
+    "objectifs": [
+      "Concevoir le modèle 3D du robot et de ses mechanismes en CAO",
+      "Imprimer en ABS la structure du robot et les parties mechaniques",
+      "Concevoir les schémas éléctriques du systmème",
+      "Souder, assembler et connecter les capteurs, emeteurs et carte de controle du robot",
+      "Développer un algorythme de Vision permetant de détécter des formes humanoïdes",
+      "Développer un algorythme de Mapping permettant de cartographier l'environement du robot (pièces, maison, appartement)",
+      "Développer un algorythme de Pathfindig permettant d'optimiser les déplacement du robot dans son environnement",
+      "Développer un algorythme de Décision permettant de prioriser les tâches selon les besoin du système",
+      "Tropicalisation de l'éléctronique du système"
+    ],
     "technologies": [
       "CAO",
       "Electronique",
@@ -67,9 +77,8 @@
     ],
     "liens": "...",
     "image": "assets/images/photo/hexa.jpg",
-    "images_galerie":[]
+    "images_galerie": []
   },
-
   {
     "id": 4,
     "titre": "Jeu AR",
@@ -77,8 +86,15 @@
     "date": "2021",
     "entreprise": "IMERIR",
     "description": "Jeux de course en Realite augmente interactif",
-    "details": "...",
-
+    "details": "Projet scolaire de fin d'année visant à développer un jeu vidéo de réalité augmentée. Contraintes : budget de 50€, équipe de 5 personnes maximum, durée de 3 semaines.",
+    "objectifs": [
+      "Développer un jeu de courses inspiré de Micro-Machines (NES)",
+      "Développer une interface utilisateur avec les règles de UI/UX vues durant les cours",
+      "Développer la création d'une piste de courses selon la disposition de jetons réels avec QR codes, disposés sur une table grâce à la visualistion AR de 4 webcams",
+      "Intégrer l'utilisation d'un bras robotique UR robotics pour mettre en place le parcours de la course",
+      "Permettre au cobot de changer la disposition du terrain pendant la course pour challenger les joueurs",
+      "Développer des joueurs IA basiques pour concourir contre le(s) joueurs"
+    ],
     "technologies": [
       "QT5",
       "C++",
@@ -89,16 +105,14 @@
     "image": "assets/images/photo/ARRobot.png",
     "images_galerie": []
   },
-
   {
     "id": 5,
     "titre": "Immo-Scan",
-    "type": "Scolaire/Proffesionel",
+    "type": "Scolaire/Profesionel",
     "date": "2020",
     "entreprise": "IMERIR",
     "description": "Robot de scan 3d de logements",
     "details": "...",
-
     "technologies": [
       "CAO",
       "Electronique",
@@ -111,16 +125,14 @@
     "image": "assets/images/photo/MBlogo.png",
     "images_galerie": []
   },
-
   {
     "id": 5,
     "titre": "Medic@",
-    "type": "Proffesionel",
+    "type": "Profesionel",
     "date": "2022",
     "entreprise": "Capgemini Engineering",
     "description": "IA d'assistance Medicale",
     "details": "...",
-
     "technologies": [
       "Python3"
     ],
@@ -128,16 +140,14 @@
     "image": "assets/images/photo/MBlogo.png",
     "images_galerie": []
   },
-
   {
     "id": 6,
     "titre": "Passerelle de communication",
-    "type": "Proffesionel",
+    "type": "Profesionel",
     "date": "2023",
     "entreprise": "INEO",
     "description": "Programme de deploiement automatique d'une passerelle de communication fledge-power ",
     "details": "...",
-
     "technologies": [
       "Docker",
       "C++",
@@ -149,7 +159,6 @@
     "image": "assets/images/photo/MBlogo.png",
     "images_galerie": []
   },
-
   {
     "id": 7,
     "titre": "BattleBot",
@@ -158,7 +167,6 @@
     "entreprise": "IMERIR",
     "description": "Robots de combat en arene",
     "details": "...",
-
     "technologies": [
       "CAO",
       "Electronique",
@@ -174,16 +182,14 @@
       "assets/images/photo/battlebot3.jpg"
     ]
   },
-
   {
     "id": 8,
     "titre": "Apsibot",
-    "type": "Proffesionel",
+    "type": "Profesionel",
     "date": "2024",
     "entreprise": "Apside",
     "description": "Essaim de robots d'assistance a PMR",
     "details": "...",
-
     "technologies": [
       "CAO",
       "Electronique",
@@ -199,16 +205,14 @@
       "assets/images/photo/iapsibot2.jpg"
     ]
   },
-
   {
     "id": 9,
     "titre": "Robot de Desinfection",
-    "type": "Scolaire/Proffesionel",
+    "type": "Scolaire/Profesionel",
     "date": "2020",
     "entreprise": "CHU Perpignan",
     "description": "Robot semi-autonome de desinfection pour le secteur medicale",
     "details": "...",
-
     "technologies": [
       "CAO",
       "Electronique",
@@ -223,7 +227,6 @@
       "assets/images/photo/Desinfection_2.PNG"
     ]
   },
-
   {
     "id": 10,
     "titre": "Robot Tondeuse",
@@ -232,7 +235,6 @@
     "entreprise": "IMERIR",
     "description": "Conception et realisation d'un robot-tondeuse",
     "details": "...",
-
     "technologies": [
       "CAO",
       "Electronique",
@@ -244,16 +246,14 @@
     "image": "assets/images/photo/MBlogo.png",
     "images_galerie": []
   },
-
   {
     "id": 11,
     "titre": "Analyse de Migration Applicative",
-    "type": "Proffesionel",
+    "type": "Profesionel",
     "date": "2025",
     "entreprise": "Berger-Levrault",
     "description": "Analyse et POC de la migration d'une application historique vers une technologie plus recente",
     "details": "...",
-
     "technologies": [
       "C",
       "C++",
@@ -264,7 +264,6 @@
     "image": "assets/images/photo/MBlogo.png",
     "images_galerie": []
   },
-
   {
     "id": 12,
     "titre": "NAO",
@@ -273,7 +272,6 @@
     "entreprise": "IMERIR",
     "description": "Developpement d'algorythmes interactifs pour le robot NAO",
     "details": "...",
-
     "technologies": [
       "C++",
       "ROS2",
@@ -288,7 +286,6 @@
       "assets/images/photo/Nao_4.jpg"
     ]
   },
-
   {
     "id": 13,
     "titre": "Corne Keyboard",
@@ -296,7 +293,6 @@
     "date": "2026",
     "description": "Conception d'un clavier ergonomique personnel",
     "details": "...",
-
     "technologies": [
       "C++",
       "Soudure",
@@ -306,7 +302,6 @@
     "image": "assets/images/photo/MBlogo.png",
     "images_galerie": []
   },
-
   {
     "id": 14,
     "titre": "Vector",
@@ -314,7 +309,6 @@
     "date": "2025",
     "description": "Developpement d'algorythmes pour les interactions avec le robot Anki Vector",
     "details": "...",
-
     "technologies": [
       "Python",
       "Docker",
@@ -324,7 +318,6 @@
     "image": "assets/images/photo/vector.jpg.png",
     "images_galerie": []
   },
-
   {
     "id": 15,
     "titre": "Game Partener",
@@ -332,7 +325,6 @@
     "date": "2025",
     "description": "Developpement d'une application Mobile autours des jeux de societes",
     "details": "...",
-
     "technologies": [
       "Flutter",
       "PHP API",
@@ -342,7 +334,6 @@
     "image": "assets/images/photo/MBlogo.png",
     "images_galerie": []
   },
-
   {
     "id": 16,
     "titre": "HomeServe",
@@ -350,7 +341,6 @@
     "date": "2025",
     "description": "Mise en place d'un serveur personnel et administration de ce dernier",
     "details": "...",
-
     "technologies": [
       "Docker",
       "Linux",
