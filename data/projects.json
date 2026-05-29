@@ -112,7 +112,15 @@
     "date": "2020",
     "entreprise": "IMERIR",
     "description": "Robot de scan 3d de logements",
-    "details": "...",
+    "details": "Immo-Scan est un projet développé pendant le confinement, visant à permettre aux agences immobilières de fournir des visites 3D de propriétés locatives sans nécessiter la présence de plusieurs personnes dans une pièce pour une visite.",
+    "objectifs": [
+      "Monter et Cabler un TurtleBot Burger de l'entreprise Turtlebot",
+      "Mettre en place un environement de développement ROS sous Ubuntu 18.04 LTS",
+      "Developper un algorythme de mapping pour permettre au robot de cartographier son environement",
+      "Developper un Algorythme de Pathfinding pour permettre au robot de se déplacer de manière autonome dans son environnement",
+      "Développer un programmer permetant de lier la cartographie par Lidar avec la Vision de la camera pour génerer une carte 3D de l'appartement/maison que le robot aurait visité",
+      "Fournir un modèle 3D du bien immobilier auz développeurs Web de l'agence pour qu'ils puissent l'incorporer dans une visite numerique sur leur site"
+    ],
     "technologies": [
       "CAO",
       "Electronique",
