@@ -376,7 +376,16 @@
     "type": "Personnel",
     "date": "2025",
     "description": "Developpement d'une application Mobile autours des jeux de societes",
-    "details": "...",
+    "details": "Projet en binome avec un ami ayant pour but de developper une application mobile cross-platform, permetant aux utilisateurs de: Lister leurs jeux de sociétés, créer des evements autours des JdS, créer des communautés autours de leurs JdS favoris et de partager leurs jeux avec des amis voulant essayer avant d'acheter",
+    "objectifs": [
+      "Developper de nouvelles competences en développement applicatif",
+      "Mettre en place un service de BDD à forte affluence",
+      "Mettre en place une application flutter pour repondre au besoin des utilisateurs",
+      "Mettre en place un serveur/service API permetant de lier la gestion du back/front",
+      "Mettre en place un serveur/service Back python3 pour les processus de calcul et gestion de la BDD",
+      "Etuve de marché",
+      "Publication sur les stores d'applications"
+    ],
     "technologies": [
       "Flutter",
       "PHP API",
@@ -388,17 +397,58 @@
   },
   {
     "id": 16,
-    "titre": "HomeServe",
+    "titre": "HomeLab",
     "type": "Personnel",
     "date": "2025",
     "description": "Mise en place d'un serveur personnel et administration de ce dernier",
-    "details": "...",
+    "details": "Projet ayant pour objectif de me faire monter en compétences sur des sujets que je mettrisais assez peu, voir pas du tout, et liant pratique avec services operationels pour mes proches et moi même",
+    "objectifs": [
+      "Augmenter ses compétences en sécurité informatique",
+      "Augmenter ses compétences en administration système",
+      "Augmenter ses compétences en Dev-Ops",
+      "Augmenter ses compétences en Réseau",
+      "Mettre en place un service de visionage Multimedia",
+      "Mettre en place un service d'hebergement web (faible affluence)",
+      "Mettre en place un service de cloud et NAS",
+      "Mettre en place un service de gestion des appareil connéctés",
+      "Mettre en place un service anti-pub pour le domicile"
+    ],
     "technologies": [
       "Docker",
       "Linux",
       "SAS"
     ],
     "liens": "...",
+    "github": "",
+    "image": "assets/images/photo/serverP2P.jpg",
+    "images_galerie": []
+  },
+  {
+    "id": 17,
+    "titre": "Wayfinder",
+    "type": "Professionel",
+    "entreprise": "Airbus",
+    "date": "2026",
+    "description": "Developpement d'un outil d'assistance de maneuvre pour l'atterissage des avions ",
+    "details": "Projet ayant pour objectif d'ajouter differents modes d'assistance pour les pilotes automatiques aeronautiques.",
+    "objectifs": [
+      "Monter un système de simulation avec des capteurs embarqués sur avion",
+      "Installer/Configurer ROS2 Jazzy pour piloter l'ensemble du système",
+      "Developer les neud ROS2 permetant de recupere les données des capteurs, traiter les images des cameras, traiter les informations VLS, calculer les vecteurs d'itineraires, afficher les maneuvres à effectuer pour le pilote",
+      "Installer/Configurer ",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "technologies": [
+      "ROS2",
+      "Docker",
+      "Linux"
+    ],
+    "liens": "...",
+    "github": "",
     "image": "assets/images/photo/serverP2P.jpg",
     "images_galerie": []
   }
