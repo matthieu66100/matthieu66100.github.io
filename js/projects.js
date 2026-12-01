@@ -4,7 +4,8 @@ async function chargerProjets() {
   try {
     const response = await fetch('../data/projects.json');
     projets = await response.json();
-    afficherProjets(projets);
+    remplirFiltre(projets);
+    appliquerFiltre();
   } catch (error) {
     console.error('Erreur:', error);
     document.getElementById('projets-container').innerHTML =
@@ -20,8 +21,86 @@ function normaliserUrl(url) {
   return /^https?:\/\//i.test(url) ? url : `https://${url}`;
 }
 
+const TYPES = [
+  { valeur: 'personnel', libelle: 'Personnel', motCle: 'perso' },
+  { valeur: 'professionnel', libelle: 'Professionnel', motCle: 'profes' },
+  { valeur: 'scolaire', libelle: 'Scolaire', motCle: 'scolaire' }
+];
+
+function aLeType(projet, type) {
+  const motCle = TYPES.find(t => t.valeur === type)?.motCle;
+  return Boolean(motCle) && (projet.type || '').toLowerCase().includes(motCle);
+}
+
+function aUnLien(projet) {
+  return estRenseigne(projet.github) || estRenseigne(projet.liens);
+}
+
+function correspondAuFiltre(projet, filtre) {
+  const [categorie, valeur] = filtre.split(':');
+  switch (categorie) {
+    case 'type': return aLeType(projet, valeur);
+    case 'tech': return projet.technologies.includes(valeur);
+    case 'lien': return aUnLien(projet);
+    default: return true;
+  }
+}
+
+function creerOption(valeur, libelle, nombre) {
+  const option = document.createElement('option');
+  option.value = valeur;
+  option.textContent = `${libelle} (${nombre})`;
+  return option;
+}
+
+function creerGroupe(libelle, options) {
+  const groupe = document.createElement('optgroup');
+  groupe.label = libelle;
+  options.forEach(option => groupe.appendChild(option));
+  return groupe;
+}
+
+function remplirFiltre(projets) {
+  const select = document.getElementById('projets-filtre');
+  const compter = filtre => projets.filter(p => correspondAuFiltre(p, filtre)).length;
+
+  const optionsType = TYPES
+    .map(t => creerOption(`type:${t.valeur}`, t.libelle, compter(`type:${t.valeur}`)));
+
+  const technologies = [...new Set(projets.flatMap(p => p.technologies))]
+    .filter(estRenseigne)
+    .sort((a, b) => a.localeCompare(b, 'fr', { sensitivity: 'base' }));
+  const optionsTech = technologies
+    .map(tech => creerOption(`tech:${tech}`, tech, compter(`tech:${tech}`)));
+
+  const optionsLien = [creerOption('lien:oui', 'GitHub ou site web', compter('lien:oui'))];
+
+  select.appendChild(creerGroupe('Type', optionsType));
+  select.appendChild(creerGroupe('Techno', optionsTech));
+  select.appendChild(creerGroupe('Liens', optionsLien));
+
+  select.addEventListener('change', appliquerFiltre);
+}
+
+function appliquerFiltre() {
+  const filtre = document.getElementById('projets-filtre').value;
+  const resultats = projets.filter(p => correspondAuFiltre(p, filtre));
+
+  afficherProjets(resultats);
+
+  const n = resultats.length;
+  document.getElementById('projets-compteur').textContent =
+    `${n} projet${n > 1 ? 's' : ''} affiché${n > 1 ? 's' : ''}`;
+}
+
 function afficherProjets(projets) {
   const container = document.getElementById('projets-container');
+  container.innerHTML = '';
+
+  if (projets.length === 0) {
+    container.innerHTML = '<p class="text-muted">Aucun projet ne correspond à ce filtre.</p>';
+    return;
+  }
 
   projets.forEach(projet => {
     const col = document.createElement('div');

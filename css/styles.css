@@ -187,3 +187,6 @@
         height: 240px;
       }
     }
+    .projets-filtre {
+      min-width: 240px;
+    }
