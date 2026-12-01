@@ -60,20 +60,16 @@
     </div>
   </footer>
 
-    <!-- Modal détails projet -->
-<div class="modal fade" id="inProgressModal" tabindex="-1" aria-labelledby="inProgressModalLabel" aria-hidden="true">
-    <div class="modal-dialog modal-dialog-centered">
+  <!-- Modal détails projet -->
+  <div class="modal fade" id="projetModal" tabindex="-1" aria-labelledby="projetModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-lg">
       <div class="modal-content">
         <div class="modal-header bg-dark text-white">
-          <h5 class="modal-title" id="inProgressModalLabel"><i class="bi bi-tools"></i> En construction</h5>
-          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+          <h5 class="modal-title" id="projetModalLabel"></h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fermer"></button>
         </div>
-        <div class="modal-body text-center py-4">
-          <p class="mb-0">Les détails de ce projet seront bientôt disponibles ! Revenez plus tard.</p>
-        </div>
-        <div class="modal-footer">
-          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
-        </div>
+        <div class="modal-body" id="projetModalBody"></div>
+        <div class="modal-footer" id="projetModalFooter"></div>
       </div>
     </div>
   </div>
