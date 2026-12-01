@@ -1,3 +1,12 @@
+/* Global : fond sombre visible lors du rebond de scroll (overscroll),
+   assorti à la navbar (haut) et au footer (bas) en bg-dark */
+    html {
+      background-color: var(--bs-dark, #212529);
+    }
+    body {
+      background-color: var(--bs-body-bg, #fff);
+    }
+
 
 
 /* About */
