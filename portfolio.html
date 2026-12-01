@@ -48,6 +48,17 @@
 
   <!-- Content Portfolio -->
   <div class="container my-5">
+    <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-4">
+      <p class="text-muted mb-0" id="projets-compteur" aria-live="polite"></p>
+      <div class="d-flex align-items-center gap-2">
+        <label for="projets-filtre" class="form-label mb-0 text-nowrap">
+          <i class="bi bi-funnel"></i> Filtrer
+        </label>
+        <select id="projets-filtre" class="form-select projets-filtre">
+          <option value="tous">Tous les projets</option>
+        </select>
+      </div>
+    </div>
     <div id="projets-container" class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
       <!-- Projets chargés ici -->
     </div>
