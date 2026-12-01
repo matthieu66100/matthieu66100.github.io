@@ -153,3 +153,28 @@
         font-size: 1.1rem;
       }
     }
+    /* portfolio - modal détails projet */
+    .projet-carousel {
+      background: #111;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .projet-carousel .carousel-item img,
+    .projet-image-unique {
+      height: 380px;
+      width: 100%;
+      object-fit: contain;
+      background: #111;
+    }
+    .projet-image-unique {
+      border-radius: 8px;
+    }
+    .projet-objectifs li {
+      margin-bottom: 6px;
+    }
+    @media (max-width: 768px) {
+      .projet-carousel .carousel-item img,
+      .projet-image-unique {
+        height: 240px;
+      }
+    }
